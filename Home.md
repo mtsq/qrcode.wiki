@@ -1,1 +1,1 @@
-Welcome to the qrcode wiki!
+![二维码](https://github.com/mtsq/qrcode/raw/master/qrcode.jpeg)
